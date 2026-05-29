@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electron 入门教程</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🚀 Electron 入门教程</h1>
+      <p class="subtitle">欢迎来到 Electron 世界！</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>📚 学习要点</h2>
+        <ul class="feature-list">
+          <li>主进程与渲染进程的区别</li>
+          <li>进程间通信 (IPC)</li>
+          <li>使用 Node.js API</li>
+          <li>创建应用菜单</li>
+          <li>文件对话框操作</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>⚡ 交互演示</h2>
+        <div class="controls">
+          <button id="sendMsgBtn" class="btn btn-primary">发送消息到主进程</button>
+          <button id="getSysInfoBtn" class="btn btn-secondary">获取系统信息</button>
+          <button id="getVersionBtn" class="btn btn-success">获取应用版本</button>
+          <button id="showNotificationBtn" class="btn btn-warning">显示通知</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>📊 系统信息</h2>
+        <div id="systemInfo" class="info-box">
+          <p>点击上方按钮获取系统信息</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>📁 文件选择</h2>
+        <div id="fileList" class="file-list">
+          <p>使用菜单栏 "文件" → "打开文件" 选择文件</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>🌐 使用 Node.js</h2>
+        <div id="nodeDemo" class="info-box">
+          <p>当前目录: <span id="currentDir"></span></p>
+          <p>当前时间: <span id="currentTime"></span></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>💡 提示：按 F12 打开开发者工具查看控制台</p>
+    </footer>
+  </div>
+
+  <!-- 引入渲染进程脚本 -->
+  <script src="renderer.js"></script>
+</body>
+</html>
